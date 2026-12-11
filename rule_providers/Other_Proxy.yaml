@@ -7,9 +7,6 @@ payload:
   - DOMAIN-SUFFIX,ja4db.com
   - DOMAIN-KEYWORD,ucoins
 
-  # JWR
-  - IP-CIDR,43.165.168.68/32,no-resolve
-
   - DST-PORT,6500
   - DOMAIN-SUFFIX,navpage.top
   - IP-CIDR,85.234.83.195/32,no-resolve
